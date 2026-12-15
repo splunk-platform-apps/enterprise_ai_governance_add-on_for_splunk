@@ -26,7 +26,8 @@ Run commands from the repository root. Prefer existing `make` targets and use `m
 ## Code Style
 
 - Use the hooks configured in `.pre-commit-config.yaml`; do not copy tool versions or hook inventories into this file
-- Do not modify files consumed by `.pre-commit-config.yaml`
+- Do not modify `.pre-commit-config.yaml` or files it explicitly references as hook configuration.
+- Files selected by a hook for validation, linting, formatting, or scanning may be edited as part of the task. Run the configured hooks and address any failures.
 - New and updated unit tests must use pytest. Do not introduce new `unittest.TestCase`-based tests
 
 
